@@ -1,0 +1,29 @@
+{
+  "name": "claude-preset-lite",
+  "displayName": "Claude Preset Lite",
+  "version": "0.1.0",
+  "description": "Distilled Claude Code behavioral rules plus plan and summary templates adapted for Antigravity Desktop. Zero runtime overhead; ports the prompt discipline of dsh-claude-preset without DSH-specific presets or compaction hooks.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "SurpassHR",
+    "url": "https://github.com/SurpassHR"
+  },
+  "homepage": "https://github.com/SurpassHR/claude-preset-lite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SurpassHR/claude-preset-lite.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "behavior",
+    "rules",
+    "efficiency",
+    "claude-code",
+    "prompt"
+  ],
+  "suggestedPrompts": [
+    "Implement this fix end to end without asking for routine approvals",
+    "Draft a concise plan with context, files, verification, and scope",
+    "Summarize this long task into a structured handoff checkpoint"
+  ]
+}
