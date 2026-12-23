@@ -1,8 +1,8 @@
 {
   "name": "claude-preset-lite",
   "displayName": "Claude Preset Lite",
-  "version": "0.1.0",
-  "description": "Distilled Claude Code behavioral rules plus plan and summary templates adapted for Antigravity Desktop. Zero runtime overhead; ports the prompt discipline of dsh-claude-preset without DSH-specific presets or compaction hooks.",
+  "version": "0.2.0",
+  "description": "Low-deliberation behavioral rules plus plan and summary templates for Antigravity Desktop. Strongly suppresses re-confirmation of settled facts and repetitive reasoning; zero runtime hooks.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "SurpassHR",
