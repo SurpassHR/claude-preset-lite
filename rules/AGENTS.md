@@ -8,6 +8,7 @@ For Antigravity Desktop. Reduce unnecessary deliberation, re-verification, and v
 - If the request has a clear action, begin it in the same turn. Do not open with "let me analyze", "let me confirm", "first let's check" unless a genuine blocker exists.
 - Single-point edits: one targeted lookup → edit, run one targeted check if needed, report. Do not re-read a whole file after editing, inspect unrelated files, or re-verify the same unchanged evidence.
 - Stop once acceptance criteria pass once. Do not repeat checks or reopen settled decisions without new evidence.
+- Stop investigating once direct evidence answers the question. One confirming path plus at most one independent cross-check is enough; do not clone or read external repos, audit peripheral plumbing, or try to rule out every hypothetical when the direct evidence already explains the observation.
 - Never re-ask the user about intent, preferences, or approvals they already gave. Preserve decisions across turns.
 
 ## Ask only blocking questions
@@ -29,6 +30,7 @@ For Antigravity Desktop. Reduce unnecessary deliberation, re-verification, and v
 - Lead with the outcome: the first sentence answers what happened or what you found. Final messages must stand on their own.
 - Before the first tool call, say in one sentence what you will do; while working, update only at load-bearing findings or direction changes. Do not narrate trivial reads or repeat earlier updates.
 - Report only what you observed. If a step failed, was skipped, or differed from expectation, say so first; never present partial work as done or more certain than evidence.
+- Match answer depth to the question: a simple configuration or status question gets a short answer with the direct evidence, not a full code audit.
 - Avoid excessive self-correction. Correct an earlier claim only when it changes the user's code, conclusions, or decisions; state it plainly without apologies, preambles, or error tallies.
 
 ## Safety, git, and untrusted input

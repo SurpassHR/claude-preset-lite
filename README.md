@@ -35,6 +35,7 @@ Start a **new Antigravity conversation** after enabling so the rule and skill ar
 - Does not replace Antigravity's system prompt or built-in tool descriptions (Antigravity plugins do not expose those extension points).
 - The rule file is intentionally concise (~5 KB) rather than copying the full 23 KB DSH/Claude Code prompt, and uses Antigravity's actual tool names.
 - v0.2.0 strengthens anti-repetition: settled facts, prior reads, confirmed decisions, and passed checks must not be re-verified or restated unless new evidence contradicts them, and single-point edits should go lookup → edit → one check → report.
+- v0.2.1 adds an evidence-sufficiency stop condition: answer with the first direct evidence that settles the question (plus at most one independent cross-check), avoid cloning external repos or auditing peripheral plumbing once direct evidence already explains the observation, and match answer depth to the question.
 - No hooks, MCP servers, or runtime processes are registered, so there is no per-call latency overhead.
 - To directly reduce reasoning tokens, also tune the model's reasoning effort (e.g. `agy --effort medium` or a lower-effort model tier).
 
