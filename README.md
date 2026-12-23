@@ -33,7 +33,7 @@ Start a **new Antigravity conversation** after enabling so the rule and skill ar
 
 - Works alongside existing plugins such as `agy-fast` and `rtk`; their routing and latency rules take precedence for tool selection.
 - Does not replace Antigravity's system prompt or built-in tool descriptions (Antigravity plugins do not expose those extension points).
-- The rule file is intentionally concise (~4.4 KB) rather than copying the full 23 KB DSH/Claude Code prompt, and uses Antigravity's actual tool names.
+- The rule file is intentionally concise (~5 KB) rather than copying the full 23 KB DSH/Claude Code prompt, and uses Antigravity's actual tool names.
 - v0.2.0 strengthens anti-repetition: settled facts, prior reads, confirmed decisions, and passed checks must not be re-verified or restated unless new evidence contradicts them, and single-point edits should go lookup → edit → one check → report.
 - No hooks, MCP servers, or runtime processes are registered, so there is no per-call latency overhead.
 - To directly reduce reasoning tokens, also tune the model's reasoning effort (e.g. `agy --effort medium` or a lower-effort model tier).
